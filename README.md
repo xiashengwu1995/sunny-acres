@@ -1,8 +1,14 @@
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/xiashengwu1995/sunny-acres/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/xiashengwu1995/sunny-acres/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
 # Sunny Acres — a gardening game
 
 A complete, original gardening game that runs offline in a desktop browser
 from its own files. Plant seeds, water them, pick ripe crops for coins, and
 squash the pests that try to eat your garden.
+
+Entry for the make.fun bounty: https://make.fun/bounty/best-gardening-game-20261201-2200
 
 ## How to play
 
